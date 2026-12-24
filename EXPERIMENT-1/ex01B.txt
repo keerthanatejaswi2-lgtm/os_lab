@@ -1,0 +1,8 @@
+
+==>1(b)
+date
+cal
+who
+whoami
+echo "Hello Operating System"
+history

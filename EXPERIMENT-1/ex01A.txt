@@ -1,0 +1,32 @@
+EXPERIMENT NO:1
+Aim:Navigate the Linux directory tree and create, inspect, copy, move and remove files and directories.
+The root directory (/) is the starting point of the Linux directory tree. An absolute path begins with /; a relative path is interpreted from the current working directory.
+CODE:
+==>1(A)
+•	man ls
+•	pwd
+•	ls
+•	mkdir LinuxLab
+•	rmdir LinuxLab
+•	touch file.txt
+•	cp file.txt file1.txt
+•	mv file1.txt newfile.txt
+•	cat file.txt
+•	more file.txt
+•	head -n 5 file.txt
+•	tail -n 5 file.txt
+•	date
+•	cal
+•	who
+•	whoami
+•	echo "Hello Operating System"
+•	history
+•	wc file1.txt
+•	sort file1.txt
+•	grep "Linux" file1.txt
+•	date > log.txt
+•	find -name "file.txt"
+•	grep "Operating" file.txt
+•	History
+•	ls missing-file.txt 2> error.txt
+•	 cat error.txt
